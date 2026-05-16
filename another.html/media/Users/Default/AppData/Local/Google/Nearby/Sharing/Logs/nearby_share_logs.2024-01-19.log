@@ -1,0 +1,6 @@
+I0119 09:16:40.682877    7500 main.cc:148] [[ Starting Nearby Share for Windows ]]
+I0119 09:16:40.775968    7500 main.cc:151] [[ Running Libc++ Toolchain version 170000 ]]
+I0119 09:16:40.818902    7500 main.cc:161] wWinMain: Shutting down all running instances.
+I0119 09:16:40.856089    7500 main.cc:164] wWinMain: No nearby_share instance is running. Exiting.
+E0000 00:00:1705655800.887886    7500 submittable_executor.cc:58] Error: Shutdown: Attempt to Shutdown on a shutdown executor.
+

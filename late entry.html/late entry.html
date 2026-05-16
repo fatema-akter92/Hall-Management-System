@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Late Entry Application</title>
+    <link rel="stylesheet" href="styles/late.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                <img src="media/logo.jpeg" alt="Daffodil International University Logo">
+                <span class="university-name">
+                    <strong>Hall</strong> <em>Management </em> <span class="green-text">System</span>
+                </span>
+            </div>
+            <div class="contact">
+                <i class="fa-solid fa-phone"></i>
+                    <span>+88 09617901212</span>
+               
+               
+            </div>
+        </div>
+        <nav class="menu">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Hall Details</a></li>
+                <li><a href="#">In-room Facilities</a></li>
+                <li><a href="#">Available Seats</a></li>
+                <li><a href="#">Late Entry Application</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Seat booking</a></li>
+                <li class="hall-portal"><a href="#">» Sign in</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="hero">
+        <h1>LATE ENTRY</h1>
+    </div>
+    
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <p><a href="#">Home</a> >Late Entry Application </p>
+    </div>
+
+    <div class="container">
+        <h2> Eligibility & Application Timing</h2>
+        <ul>
+            <li> Students must apply for late entry at least 2 hours before their expected return.</li><br>
+            <li> Late entry requests will only be accepted between 5:00 pM and 9:00 PM (except for emergencies).</li><br>
+            <li> Frequent late entries (more than 3 times per month) will require warden approval </li><br>
+        </ul>
+
+        <h2>Valid Reasons for Late Entry</h2>
+        <p><bold>❌ Late entry due to personal outings, parties, or entertainment is not allowed.</bold></p><br>
+        <ul>
+            <li>Health emergencies (must attach medical proof if necessary)</li><br>
+            <li>Personal emergencies (case-by-case approval)</li><br>
+            <li>Academic events (e.g., workshops, exams, study groups)</li><br>
+        </ul>
+
+        <p class="highlight"><strong>The Hall payment should be done during academic registration (beginning in the semester)</strong></p>
+        
+        <h2>Approval Process</h2>
+        <ul>
+            <li>Approved students must show their approval notification at the hall gate</li><br>
+            <li> Applications will be reviewed by the Hall Warden or Assistant Warden</li><br>
+            <li>Entry beyond 9.00 pM is only allowed in case of medical or academic emergencies.</li>
+        </ul>
+
+        <h2>Guardian Contact Number</h2>
+        <ul>
+            <li><bold>Parents :</bold>01237892698 (Father/Mother)</li><br>
+            <li><bold>Guardian :</bold>0123746398</li><br>
+        </ul>
+    </div>
+    <div class="content">
+        <div class="left">
+            <h1><span class="blue-text">LATE ENTRY</span> <br><i class="blue-text"> APPLICATION</i></h1>
+        </div>
+        <div class="right">
+            <form action="#" method="post">
+                <label for="team">Hall Category <span class="required">*</span></label>
+                <select id="team" name="team">
+                     <option>Select the Hall...</option> 
+                    <option>Younus Khan Scholar Garden 1 Block A</option>
+                    <option>Younus Khan Scholar Garden 2 Block A</option>
+                    <option>Rowshan Ara Scholar Garden 01</option>
+                    <option>Rowshan Ara Scholar Garden 02</option>
+                </select>
+
+                <label for="warden">Select Warden <span class="required">*</span></label>
+              <select id="warden" name="warden" required>
+                  <option value="warden1">Warden - Block A</option>
+                  <option value="warden2">Warden - Block B</option>
+                     <option value="warden3">Chief Warden</option>
+                   </select>
+
+                <label for="warden_contact">Warden Contact Number <span class="required">*</span></label>
+              <input type="tel" id="warden_contact" name="warden_contact" placeholder="Auto-filled based on selection" readonly>
+
+                 <label for="warden_email">Warden Email <span class="required">*</span></label>
+                   <input type="email" id="warden_email" name="warden_email" placeholder="Auto-filled based on selection" readonly>
+
+
+                <label for="name">Name <span class="required">*</span></label>
+                <input type="text" id="name" name="name" placeholder="Enter name..." required>
+
+                <label for="email">Email <span class="required">*</span></label>
+                <input type="email" id="email" name="email" placeholder="Enter email..." required>
+
+                <label for="mobile">Mobile <span class="required">*</span></label>
+                <input type="tel" id="mobile" name="mobile" placeholder="Enter mobile no..." required>
+
+                <label for="id">ID <span class="required">*</span></label>
+                <input type="text" id="id" name="id" placeholder="Enter ID...">
+
+                <label for="title">Reason <span class="required">*</span></label>
+                <input type="text" id="title" name="title" placeholder="Enter reason..." required>
+
+                <label for="description">Description <span class="required">*</span></label>
+                <textarea id="description" name="description" placeholder="Enter your clarifiction..."></textarea>
+
+                <label class="urgent-label">
+                    <input type="checkbox" name="urgent">Urgent
+                </label>
+
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </div>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>LOCATION</h3>
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.9173249909544!2d90.37013291498197!3d23.750864884590265!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755bf6ebee10f01%3A0x9153e4597e82c5d5!2sDaffodil%20International%20University!5e0!3m2!1sen!2sbd!4v1614098282521!5m2!1sen!2sbd" 
+                    width="250" height="200" style="border:0;" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+    
+            <div class="footer-section">
+                <h3>CONTACT</h3>
+                <p>📞 Call Center No. +88 09617901212</p><br>
+                <p>📞  Hall 1 (YKSG-01)</p><br>
+                <p>📞 Hall 2 (YKSG-02)</p><br>
+                <p>📞  Female Hall 1 (RASG-01)</p><br>
+                <p>📞  Female Hall 2 (RASG-02)</p><br>
+                <p>📞  Hall (Creative-int)</p><br>
+                <p>✉️ hall@managementsystem.edu.bd</p><br>
+            </div>
+    
+            <div class="footer-section">
+                <h3>USEFUL LINKS</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#"> Hall Details</a></li>
+                    <li><a href="#">In-room Facilities</a></li>
+                    <li><a href="#">Available Seats</a></li>
+                    <li><a href="#">Late Entry Application</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Seat booking</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-section">
+                <h3>USEFUL LINKS</h3>
+                <ul>
+                    <li><a href="#">Hall Administration</a></li>
+                    <li><a href="#">Message from Provost</a></li>
+                    <li><a href="#">Code of Conduct</a></li>
+                    <li><a href="#">News & Events</a></li>
+                </ul>
+            </div>
+        </div>
+    
+        <div class="footer-bottom">
+            <p>Copyright © 2024 Hall Management System. All Rights Reserved.</p>
+            <p>All Halls of University (DIU) are Operated by Creative International.</p>
+        </div>
+    </footer>
+</body>
+</html>

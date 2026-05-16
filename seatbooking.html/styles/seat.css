@@ -1,0 +1,309 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    width: 100%;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 10px 30px;
+   
+
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 70px;
+    margin-right: 10px;
+}
+
+.university-name {
+    font-size: 15px;
+    color: #003366;
+}
+
+.university-name em {
+    font-style: italic;
+    opacity: 0.7;
+}
+
+.green-text {
+    color: green;
+}
+
+.contact {
+    display: flex;
+    align-items: center;
+    color: #141212;
+    font-weight: bold;
+}
+
+.contact img {
+    height: 20px;
+    margin-right: 5px;
+}
+.menu {
+    background: #003366;
+
+    
+}
+
+.menu ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 30px 0;
+    
+}
+
+.menu ul li {
+    margin: 0 35px;
+}
+
+.menu ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+.menu ul li a:hover,
+.menu p:hover {
+    color: #f0a500;
+}
+
+.hall-portal a {
+    font-weight: bold;
+    color: orange;
+}
+ 
+.background-section {
+    background: url('hall2.jpeg') no-repeat center center/cover;
+    height: 500px; /* Adjust height as needed */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+    text-align: center; 
+} 
+
+/* Slider Container */
+.slider-container {
+    position: relative;
+    max-width: 100%;
+    margin: auto;
+    /* overflow: hidden; */
+}
+
+/* Individual Slide */
+.slide {
+    display: none; /* Hide all slides initially */
+    position: relative;
+    width: 100%;
+    text-align: left;
+    display: flex; /* Ensuring images and text stay in row */
+     align-items: center;  
+    margin-top: 130px;
+    padding: 10px 60px ;
+}
+
+.slide img {
+    width:45%;
+    height: auto;
+    border-radius:2%;
+    margin-right: 90px;
+
+}
+
+.slide-content {
+    width: 45%;
+    padding: 10px;
+}
+
+ .slide-content h4 {
+    color: orange;
+    font-size: 18px;
+    margin-bottom: 5px;
+     margin-left: 25px;
+    margin-bottom: 25px;
+    
+} 
+
+.slide-content h2 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    margin-left: 25px;
+}
+
+.slide-content p {
+    font-size: 16px;
+    line-height: 1.6;
+     margin-left: 25px; 
+    margin-top: 20px;
+    max-width: 600px;
+}
+
+
+/* Responsive Design */
+ @media (max-width: 768px) {
+    .slide {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .slide img {
+        width: 100%;
+    }
+
+    .slide-content {
+        width: 90%;
+    }
+ }
+ 
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 100%;
+    margin: auto;
+    gap: 40px;
+    padding: 10px 50px ;
+}
+
+.text-section {
+    flex: 1;
+    padding: 20px;
+}
+
+.sub-heading  {
+    color: orange;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: left;
+    margin-top: 70px;
+  
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 25px 0;
+    text-align: left;
+}
+
+.text-section p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: black;
+    max-width: 600px;
+    text-align: left;
+}
+
+.image-section {
+    flex: 1;
+    text-align: right;
+    margin-top: 130px;
+}
+
+.image-section img {
+    width: 94%;
+    max-width: 5000px;
+    border-radius: 12px;
+}
+
+footer {
+    margin-top: 300px;
+    background-color: #000;  /* Ensures full black background */
+    color: white;
+    padding: 100px 20px;
+    width: 100%;
+    left:0;
+    position: relative; 
+}
+
+.footer-container 
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1900px; /* Fixed incorrect width */
+    margin: auto;
+}
+
+.footer-section {
+    flex: 1;
+    padding: 25px;
+    min-width: 200px;
+    margin-right: 40px;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.footer-section h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.footer-section ul li {
+    margin-bottom: 12px;
+}
+
+.footer-section ul li a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.footer-section ul li a:hover,
+.footer-section p:hover {
+    color: #f0a500;
+}
+
+.footer-bottom {
+    text-align: center; 
+    margin-top: 50px; /* Reduced margin to fix excessive space */
+    padding-top: 10px;
+    border-top: 1px solid #f6f0f0;
+    background-color: #000;  /* Ensures full black background */
+    width: 100%;
+}
+
+.footer-bottom p {
+    margin: 10px 0;
+    font-size: 16px;
+}

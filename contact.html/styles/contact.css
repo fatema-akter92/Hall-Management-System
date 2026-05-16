@@ -1,0 +1,285 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    width: 100%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 10px 30px;
+   
+
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 70px;
+    margin-right: 10px;
+}
+
+.university-name {
+    font-size: 15px;
+    color: #003366;
+}
+
+.university-name em {
+    font-style: italic;
+    opacity: 0.7;
+}
+
+.green-text {
+    color: green;
+}
+
+.contact {
+    display: flex;
+    align-items: center;
+    color: #141212;
+    font-weight: bold;
+}
+
+.contact img {
+    height: 20px;
+    margin-right: 5px;
+}
+
+.menu {
+    background: #003366;
+    
+}
+
+.menu ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 30px 0;
+    
+}
+
+.menu ul li {
+    margin: 0 35px;
+}
+
+.menu ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+.menu ul li a:hover,
+.menu p:hover {
+    color: #f0a500;
+}
+
+.hall-portal a {
+    font-weight: bold;
+    color: orange;
+}
+ 
+.background-section {
+    background: url('hall2.jpeg') no-repeat center center/cover;
+    height: 500px; /* Adjust height as needed */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+    position: fixed;
+}
+/* body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f5f5f5;
+} */
+    body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0; 
+    padding:0; 
+    background-color: #f5f9fc;
+    color: #333;
+
+} 
+
+.card {
+    /* background-color: white; */
+    /* border-radius: 8px; */
+    /* box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); */
+    padding:80px;
+    text-align:left;
+    /* max-width: 100px; */
+    /* width: 100%;  */
+    margin-right:100px;
+    margin: 0;
+
+}
+
+h1 {
+    color: #114477;
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+.address {
+    color: #171818;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.phone {
+    color: #030506;
+    font-size: 15px;
+}
+  /* body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 100px;
+    background-color: #f5f9fc;
+    color: #333;
+}  */
+
+.container {
+     /* max-width: 1900px;  */
+    /* background-color: white; */
+    padding:30px 80px;
+    border-radius:8px;
+    /* box-shadow: 0 0 20px rgba(0, 0, 0, 0.1); */
+}
+
+ .container h1 {
+   color: #2c5282;
+    margin-bottom:10px;
+    text-align:center; 
+    font-size:28px;
+    /* width: 100%; */
+    margin-left: 80px;
+}
+
+h2 {
+    color: #4299e1;
+    margin-top:0;
+    margin-bottom: 25px;
+    text-align: center;
+    font-size: 18px;
+    font-weight:bold;
+}
+
+table {
+    width: 100%;
+    border-collapse:collapse;
+    margin-top:50px;
+}
+
+th {
+    background-color: #2c5282;
+    color: white;
+    padding: 20px 70px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #e2e8f0;
+
+}
+
+tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+tr:hover {
+    background-color: #ebf8ff;
+}
+
+.email {
+    word-break: break-all;
+}
+
+footer {
+    margin-top: 200px;
+    background-color: #000;  /* Ensures full black background */
+    color: white;
+    padding: 100px 20px;
+    width: 100%;
+    left:0;
+    position: relative; 
+}
+
+.footer-container 
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1900px; /* Fixed incorrect width */
+    margin: auto;
+}
+
+.footer-section {
+    flex: 1;
+    padding: 25px;
+    min-width: 200px;
+    margin-right: 40px;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.footer-section h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.footer-section ul li {
+    margin-bottom: 12px;
+}
+
+.footer-section ul li a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.footer-section ul li a:hover,
+.footer-section p:hover {
+    color: #f0a500;
+}
+
+.footer-bottom {
+    text-align: center; 
+    margin-top: 50px; /* Reduced margin to fix excessive space */
+    padding-top: 10px;
+    border-top: 1px solid #f6f0f0;
+    background-color: #000;  /* Ensures full black background */
+    width: 100%;
+}
+
+.footer-bottom p {
+    margin: 10px 0;
+    font-size: 16px;
+}
